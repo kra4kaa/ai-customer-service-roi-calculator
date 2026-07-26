@@ -1,0 +1,4 @@
+scenario_name,monthly_inquiries,avg_minutes_per_inquiry,employee_hourly_cost,automation_rate,resolution_quality,initial_implementation_cost,monthly_ai_subscription,monthly_monitoring_cost,ai_error_rate,cost_per_error,additional_conversion_rate,avg_margin_per_extra_conversion,implementation_delay_months,monthly_delay_cost
+pesymistyczny,4200,5.5,42,0.30,0.82,45000,3200,1600,0.055,95,0.0008,100,3,1500
+bazowy,5000,6.0,45,0.45,0.90,35000,2500,1200,0.015,80,0.0020,120,1,800
+optymistyczny,6500,7.0,50,0.62,0.94,32000,2300,1000,0.018,65,0.0035,140,0,500
