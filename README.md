@@ -1,9 +1,5 @@
 # Projekt 12 - Kalkulator opłacalności wdrożenia AI w firmie
 
-## Autorzy projektu
-
-Imię i nazwisko: ............................................................
-
 ## Temat
 
 **Ocena opłacalności wdrożenia narzędzia AI do automatyzacji obsługi klienta.**
